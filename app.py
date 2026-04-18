@@ -7,9 +7,9 @@ def fjkfkj():
 def fkfjkss():
     if(request.method=='POST'):
         try:
-            num1=int(request.form['a'])
-            num2=int(request.form['b'])
-            r=num1+num2
+            a1=int(request.form['a'])
+            b2=int(request.form['b'])
+            r=a1+b2
             return render_template('web.html',result=r)
         except:
             return render_template('web.html',result='invalid input')
